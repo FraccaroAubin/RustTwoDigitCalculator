@@ -43,6 +43,10 @@ fn main() {
             .read_line(&mut choix)
             .expect("Failed to read line");
 
+        if choix.trim() == "q" || choix.trim() == "quit" {
+            break;
+        }
+
         let resultat = calculer_resultat(&first_digit, &second_digit, &choix);
 
         println!("Le résultat est {}", resultat);
